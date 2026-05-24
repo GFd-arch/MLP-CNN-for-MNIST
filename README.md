@@ -27,6 +27,7 @@ Open test_model.py, specify the saved model's path and the test dataset's path, 
 
 ### Project Structure.
 
+```text
  PJ1/
  ├── README.md
  ├── test_model.py
@@ -50,4 +51,4 @@ Open test_model.py, specify the saved model's path and the test dataset's path, 
  │   └── runner.py
  ├── outputs/
  └── saved_models/
-
+```
