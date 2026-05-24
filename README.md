@@ -14,6 +14,19 @@ First look into the `dataset_explore.ipynb` and get familiar with the data.
 4. `MomentGD` in `optimizer.py`
 5. Modifications in `runner.py` if needed when your model structure is slightly different from the given example.
 
+### Dataset Preparation.
+
+Create new folder /dataset, and download /MNIST within the folder, directory as follows:
+
+```text
+ main/
+ ├── dataset/
+      └── MNIST/
+            ├── t10k-images-idx3-ubyte.gz
+            ├── t10k-labels-idx1-ubyte.gz
+            ├── train-images-idx3-ubyte.gz
+            └── train-labels-idx1-ubyte.gz
+```
 
 ### Train the model.
 
@@ -28,7 +41,7 @@ Open test_model.py, specify the saved model's path and the test dataset's path, 
 ### Project Structure.
 
 ```text
- PJ1/
+ main/
  ├── README.md
  ├── test_model.py
  ├── test_train.py
