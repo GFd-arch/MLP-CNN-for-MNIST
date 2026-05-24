@@ -25,5 +25,29 @@ If you want to train the model on your own dataset, just change the values of va
 
 Open test_model.py, specify the saved model's path and the test dataset's path, then run the script, the script will output the accuracy on the test dataset.
 
+### Project Structure.
 
+ PJ1/
+ ├── README.md
+ ├── test_model.py
+ ├── test_train.py
+ ├── weight_visualization.py
+ ├── best_models/
+ ├── dataset/
+ │   └── MNIST/
+ │        └── README.md
+ ├── draw_tools/
+ │   ├── draw.py
+ │   └── plot.py
+ ├── figs/
+ ├── mynn/
+ │   ├── __init__.py
+ │   ├── lr_scheduler.py
+ │   ├── metric.py
+ │   ├── models.py
+ │   ├── op.py
+ │   ├── optimizer.py
+ │   └── runner.py
+ ├── outputs/
+ └── saved_models/
 
